@@ -1,0 +1,183 @@
+.portfolio-container {
+  min-height: 100vh;
+  background-color: #fafafa;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+.portfolio-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.page-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 2rem;
+}
+
+.portfolio-info {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 2rem;
+}
+
+.portfolio-info h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+}
+
+.portfolio-info p {
+  color: #718096;
+  margin: 0.25rem 0;
+}
+
+.returns-section, .yearly-returns-section, .chart-section {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 2rem;
+}
+
+.returns-section h3, .yearly-returns-section h3, .chart-section h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 1rem;
+}
+
+.table-container {
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.returns-table, .yearly-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.returns-table th, .yearly-table th {
+  background: #f7fafc;
+  padding: 0.75rem;
+  text-align: left;
+  font-weight: 600;
+  color: #2d3748;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.returns-table td, .yearly-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.returns-table td:first-child, .yearly-table td:first-child {
+  text-align: left;
+  font-weight: 500;
+}
+
+.positive {
+  color: #38a169;
+  font-weight: 500;
+}
+
+.negative {
+  color: #e53e3e;
+  font-weight: 500;
+}
+
+.year-cell {
+  font-weight: 600 !important;
+  color: #2d3748 !important;
+}
+
+.ytd-cell {
+  font-weight: 600 !important;
+  background: #f7fafc;
+}
+
+.note {
+  font-size: 0.8rem;
+  color: #718096;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+.chart-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+  color: #718096;
+}
+
+.chart-controls span:last-child {
+  color: #48bb78;
+  cursor: pointer;
+}
+
+.chart-controls span:last-child:hover {
+  text-decoration: underline;
+}
+
+.chart-container {
+  margin: 1rem 0;
+  background: white;
+  border-radius: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .portfolio-content {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2rem;
+  }
+  
+  .returns-section, .yearly-returns-section, .chart-section {
+    padding: 1rem;
+  }
+  
+  .returns-table, .yearly-table {
+    font-size: 0.75rem;
+  }
+  
+  .returns-table th, .yearly-table th,
+  .returns-table td, .yearly-table td {
+    padding: 0.5rem 0.25rem;
+  }
+  
+  .chart-container {
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-content {
+    padding: 0.5rem;
+  }
+  
+  .portfolio-header {
+    padding: 1rem;
+  }
+  
+  .logo-text {
+    font-size: 1rem;
+  }
+  
+  .page-title {
+    font-size: 1.75rem;
+  }
+}
