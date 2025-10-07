@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React from 'react';
 import { blogPosts, navigationSections } from '../data/blogData';
 import './Home.css';
 
@@ -47,5 +47,6 @@ const Home: React.FC = () => {
     </div>
   );
 };
+
 
 export default Home;
